@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Guess The Number</title>
+</head>
+<body>
+    <div id="game-container" class="black-shadow">
+        <h1> Guess The Number! </h1>
+        <p>Current Score: <span id="current-score">0</span></p>
+        <p> Try to guess the number between 1 and 100.</p>
+        <p> Red shadow will get smaller as the guess gets closer.</p>
+        <form id="guess-form">
+            <input type="number" id="guess-input" placeholder="Enter guess between 1 and 100" min="1" max="100" required>
+            <button type="submit" id="submit-button">Submit Guess</button>
+        </form>
+        <button id="reset-button" hidden>Generate New Number To Guess</button>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>

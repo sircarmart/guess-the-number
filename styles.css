@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(to right bottom, rgb(18, 156, 219), rgb(150, 191, 204));
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#guess-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#game-container {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.black-shadow {
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, .3);
+}
+
+.green-shadow {
+    box-shadow: 0 0 20px rgb(65, 238, 42);
+}
+
+.red-shadow {
+    box-shadow: 0 0 20px rgba(221, 28, 28, 1);
+}
+
+h1, p {
+    text-align: center;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+button {
+    background: rgb(18, 156, 219);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.8);
+    /* font-size: 30px; */
+    /* transition: all 2000ms ease; */
+}
